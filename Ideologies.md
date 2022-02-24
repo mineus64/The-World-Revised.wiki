@@ -34,7 +34,7 @@ There are several unique ideologies found within The World Revised. They are des
 
 ## Revolutionary Socialism
 
-*Revolutionary Socialism is a system where a strong central authority enforces total equality by law. Though the people nominally have a voice in their governance, voices which dissent against this system are usually quietly...disappeared."
+*Revolutionary Socialism is a system where a strong central authority enforces total equality by law. Though the people nominally have a voice in their governance, voices which dissent against this system are usually quietly...disappeared.*
 
 ## Bolshevism
 
